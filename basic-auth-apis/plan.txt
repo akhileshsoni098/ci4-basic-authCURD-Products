@@ -1,0 +1,46 @@
+
+*PHP + CI4 API's With Basic Auth*
+
+Products Management System :
+
+Table Name: Products     (completed)
+
+Columns: id, title, cost, description, product_image, created_at  (completed)
+
+Controller - Product Resource Controller   (completed)
+
+Model - ProductModel.php                   (completed)
+
+Routes :
+POST - Create Products - "/product/add"     (completed)
+GET - List Products - "/product/list"        (completed)
+GET - Single Product Data - "/product/{product_id}"   (completed)
+PUT - Update Product API - "/product/{product_id}"
+DELETE - DELETE Product API - "/product/{product_id}"    (completed)
+
+Additional Concepts
+- Product Image with API Call + cloud upload        (completed)
+- Filter (Basic Auth)                                (completed)
+- Method Spoofing  (POST allowed)     _method:PUT    (completed)               
+- Validation                                         (done)
+
+
+
+
+//==================== 
+
+
+
+*Toolbocs* 
+
+Notification API response  -- Aligned according to client side requirement  (done)
+
+Fixed and modified bug realted to Giveaway Post API    (done)
+
+
+
+
+
+
+
+
